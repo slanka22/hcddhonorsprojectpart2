@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact TalentFlow - Get in Touch</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">TalentFlow</div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <h1>Get in Touch</h1>
+            <p>Have questions? We'd love to hear from you. Reach out to our team.</p>
+        </section>
+
+        <section class="contact-content">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Contact Information</h2>
+                    <div class="info-item">
+                        <h3>Email</h3>
+                        <p><a href="mailto:hello@talentflow.io">hello@talentflow.io</a></p>
+                        <p><a href="mailto:support@talentflow.io">support@talentflow.io</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Phone</h3>
+                        <p><a href="tel:+18005551234">+1 (800) 555-1234</a></p>
+                        <p>Monday-Friday, 9 AM - 6 PM EST</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Office Address</h3>
+                        <p>
+                            TalentFlow, Inc.<br>
+                            450 Tech Boulevard<br>
+                            San Francisco, CA 94103<br>
+                            United States
+                        </p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Response Time</h3>
+                        <p>We typically respond to inquiries within 2 business hours during business days.</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h2>Send us a Message</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required aria-label="Full Name">
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required aria-label="Email Address">
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="company">Company Name</label>
+                            <input type="text" id="company" name="company" aria-label="Company Name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" aria-label="Phone Number">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required aria-label="Subject">
+                                <option value="">-- Select a topic --</option>
+                                <option value="demo">Request a Demo</option>
+                                <option value="sales">Sales Inquiry</option>
+                                <option value="support">Technical Support</option>
+                                <option value="partnership">Partnership Opportunity</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="error-message" id="subjectError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required aria-label="Message"></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="privacy" name="privacy" required aria-label="I agree to privacy policy">
+                            <label for="privacy">I agree to the <a href="#">Privacy Policy</a> and <a href="#">Terms of Service</a> *</label>
+                            <span class="error-message" id="privacyError"></span>
+                        </div>
+
+                        <button type="submit" class="cta-button">Send Message</button>
+                        <div class="form-message" id="formMessage"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <article class="faq-item">
+                    <h3>How long is the free trial?</h3>
+                    <p>Our free trial lasts 14 days and gives you full access to all TalentFlow features. No credit card required to start.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>Can I integrate TalentFlow with my existing systems?</h3>
+                    <p>Yes! TalentFlow integrates with 100+ popular business applications including payroll, accounting, and productivity tools.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>What happens to my data if I cancel?</h3>
+                    <p>You maintain full access to your data. We provide export options so you can download or transfer everything before cancellation.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>Is my employee data secure?</h3>
+                    <p>Yes. We use enterprise-grade encryption, GDPR and CCPA compliance, SOC 2 certification, and regular security audits.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>Do you offer onboarding support?</h3>
+                    <p>Absolutely! All plans include implementation assistance, training, and a dedicated onboarding specialist for your team.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>What's your customer support like?</h3>
+                    <p>We offer 24/7 email and chat support, with phone support for Enterprise plans. Average response time is under 2 hours.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>TalentFlow</h4>
+                <p>Transforming HR through intelligent automation.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Product</h4>
+                <ul>
+                    <li><a href="services.html">Features</a></li>
+                    <li><a href="index.html#pricing">Pricing</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">API Docs</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Compliance</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 TalentFlow, Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

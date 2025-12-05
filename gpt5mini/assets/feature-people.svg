@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="fpTitle fpDesc">
+  <title id="fpTitle">People and privacy icon</title>
+  <desc id="fpDesc">Two-person silhouette symbolizing people-first and privacy</desc>
+  <circle cx="22" cy="22" r="8" fill="#00BFA6"/>
+  <circle cx="42" cy="22" r="8" fill="#0A8F74"/>
+  <path d="M12 44c4-6 20-6 28 0" fill="#dff7ef"/>
+</svg>

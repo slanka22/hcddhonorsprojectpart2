@@ -1,0 +1,13 @@
+hero-dashboard.jpg - HR leader reviewing an AI-powered people analytics dashboard on a laptop
+feature-automation.jpg - Checklist with automated completion indicators representing HR workflow automation
+feature-analytics.jpg - People analytics charts showing employee engagement and retention trends
+feature-ethics.jpg - Two colleagues collaborating with a shield icon representing responsible AI
+about-team.jpg - PeoplePulse AI team collaborating in an open office around laptops and whiteboards
+team-ceo.jpg - Portrait of CEO Alex Martinez smiling in a professional setting
+team-cto.jpg - Portrait of CTO Dr. Lina Chen in front of a whiteboard with diagrams
+team-ops.jpg - Portrait of COO David Johnson in a conference room
+module-hiring.jpg - Recruiter reviewing AI-summarized candidate profiles on a laptop
+module-onboarding.jpg - New employee walking into an office with a welcome kit
+module-performance.jpg - Manager and employee having a one-on-one conversation with performance notes on a tablet
+module-analytics.jpg - People analytics dashboard showing charts and metrics on a large display
+contact-office.jpg - Modern office reception area with comfortable seating and plants

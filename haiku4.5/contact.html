@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact TalentFlow AI - Get in touch with our team for questions or to schedule a demo">
+    <title>Contact - TalentFlow AI</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="index.html" class="logo-link">TalentFlow AI</a>
+                </div>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <h1>Get In Touch</h1>
+            <p>We'd love to hear from you. Reach out to our team today.</p>
+        </section>
+
+        <section class="contact-container">
+            <div class="contact-info">
+                <article class="contact-card">
+                    <h3>Sales Inquiries</h3>
+                    <p><strong>Email:</strong> <a href="mailto:sales@talentflow.ai">sales@talentflow.ai</a></p>
+                    <p><strong>Phone:</strong> <a href="tel:+14155551234">+1 (415) 555-1234</a></p>
+                    <p>Interested in TalentFlow AI for your organization? Our sales team is ready to help you get started.</p>
+                </article>
+
+                <article class="contact-card">
+                    <h3>Customer Support</h3>
+                    <p><strong>Email:</strong> <a href="mailto:support@talentflow.ai">support@talentflow.ai</a></p>
+                    <p><strong>Phone:</strong> <a href="tel:+14155555555">+1 (415) 555-5555</a></p>
+                    <p>Have questions about your account? Our support team is available 24/7 to assist you.</p>
+                </article>
+
+                <article class="contact-card">
+                    <h3>Partnerships</h3>
+                    <p><strong>Email:</strong> <a href="mailto:partners@talentflow.ai">partners@talentflow.ai</a></p>
+                    <p>Interested in becoming a TalentFlow AI partner? We'd love to explore opportunities together.</p>
+                </article>
+
+                <article class="contact-card">
+                    <h3>Office Location</h3>
+                    <p><strong>TalentFlow AI Headquarters</strong></p>
+                    <p>123 Innovation Drive<br>San Francisco, CA 94105<br>United States</p>
+                </article>
+            </div>
+
+            <div class="contact-form-section">
+                <h2>Send us a Message</h2>
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Full Name <span class="required" aria-label="required">*</span></label>
+                        <input type="text" id="name" name="name" required aria-required="true" placeholder="Your full name">
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address <span class="required" aria-label="required">*</span></label>
+                        <input type="email" id="email" name="email" required aria-required="true" placeholder="your@email.com">
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+1 (555) 555-5555">
+                        <span class="error-message" id="phoneError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="company">Company Name <span class="required" aria-label="required">*</span></label>
+                        <input type="text" id="company" name="company" required aria-required="true" placeholder="Your company">
+                        <span class="error-message" id="companyError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject <span class="required" aria-label="required">*</span></label>
+                        <select id="subject" name="subject" required aria-required="true">
+                            <option value="">-- Please select a subject --</option>
+                            <option value="demo">Schedule a Demo</option>
+                            <option value="pricing">Pricing Information</option>
+                            <option value="support">Technical Support</option>
+                            <option value="partnership">Partnership Opportunity</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <span class="error-message" id="subjectError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="employees">Company Size <span class="required" aria-label="required">*</span></label>
+                        <select id="employees" name="employees" required aria-required="true">
+                            <option value="">-- Please select company size --</option>
+                            <option value="1-50">1 - 50 employees</option>
+                            <option value="51-200">51 - 200 employees</option>
+                            <option value="201-500">201 - 500 employees</option>
+                            <option value="501-1000">501 - 1,000 employees</option>
+                            <option value="1000+">1,000+ employees</option>
+                        </select>
+                        <span class="error-message" id="employeesError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message <span class="required" aria-label="required">*</span></label>
+                        <textarea id="message" name="message" rows="6" required aria-required="true" placeholder="Tell us how we can help..."></textarea>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                        <label for="newsletter">Subscribe to our newsletter for HR insights and updates</label>
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="terms" name="terms" required aria-required="true">
+                        <label for="terms">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a> <span class="required" aria-label="required">*</span></label>
+                        <span class="error-message" id="termsError"></span>
+                    </div>
+
+                    <button type="submit" class="button button-primary">Send Message</button>
+                    <span class="success-message" id="successMessage" style="display: none;">Thank you! Your message has been sent successfully. We'll be in touch shortly.</span>
+                </form>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <article class="faq-item">
+                    <h4>How quickly can we implement TalentFlow AI?</h4>
+                    <p>Most implementations take 2-4 weeks depending on your system complexity. We provide full onboarding support and training for your team throughout the process.</p>
+                </article>
+                <article class="faq-item">
+                    <h4>Is my employee data secure?</h4>
+                    <p>Yes. We use bank-level encryption, comply with GDPR and CCPA, and undergo regular third-party security audits. Your data is your data.</p>
+                </article>
+                <article class="faq-item">
+                    <h4>Do you offer a free trial?</h4>
+                    <p>Absolutely! All plans include a 14-day free trial with full access to features. No credit card required to get started.</p>
+                </article>
+                <article class="faq-item">
+                    <h4>What if I need help with my account?</h4>
+                    <p>Our customer support team is available 24/7 via email, phone, and our in-app chat. Enterprise customers have a dedicated account manager.</p>
+                </article>
+                <article class="faq-item">
+                    <h4>Can TalentFlow AI integrate with our existing systems?</h4>
+                    <p>We integrate with 50+ popular HR, payroll, and business systems. If we don't integrate with something you use, we offer a robust API for custom connections.</p>
+                </article>
+                <article class="faq-item">
+                    <h4>What's your cancellation policy?</h4>
+                    <p>Month-to-month plans can be cancelled anytime. Annual plans include a 30-day money-back guarantee. No hidden fees or long-term contracts required.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="cta">
+            <h2>Ready to Get Started?</h2>
+            <p>Join hundreds of companies transforming their HR operations with TalentFlow AI.</p>
+            <a href="#contactForm" class="button button-primary button-large">Contact Our Team</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>TalentFlow AI</h4>
+                <p>Intelligent HR management for the modern workforce.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Product</h4>
+                <ul>
+                    <li><a href="services.html">Features</a></li>
+                    <li><a href="index.html#pricing">Pricing</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">API Docs</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 TalentFlow AI. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

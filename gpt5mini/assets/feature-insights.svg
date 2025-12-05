@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="fiTitle fiDesc">
+  <title id="fiTitle">Insights icon</title>
+  <desc id="fiDesc">Lightbulb symbol representing insights and recommendations</desc>
+  <path d="M32 12a12 12 0 00-6 22v6h12v-6a12 12 0 00-6-22z" fill="#00BFA6"/>
+  <rect x="28" y="42" width="8" height="6" fill="#0A8F74"/>
+</svg>

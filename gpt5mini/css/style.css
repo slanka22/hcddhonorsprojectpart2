@@ -1,0 +1,90 @@
+:root{
+  --bg:#fbfdff;
+  --text:#071A2F;
+  --muted:#5B6B78;
+  --accent:#00BFA6;
+  --accent-2:#0A8F74;
+  --primary:#071A2F;
+  --surface:#ffffff;
+  --focus:3px solid #FFD166;
+  --radius:10px;
+  --container:1200px;
+  --gap:1.25rem;
+  font-size:16px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;line-height:1.45;
+}
+.container{max-width:var(--container);margin:0 auto;padding:1rem}
+.skip-link{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden}
+.skip-link:focus{position:static;width:auto;height:auto;padding:.5rem;background:#000;color:#fff;left:1rem}
+.site-header{background:linear-gradient(180deg,#ffffff 0%, #f7fbfd 100%);border-bottom:1px solid #e6eef3}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:.75rem 0}
+.brand{display:flex;align-items:center;gap:.5rem;text-decoration:none;color:var(--text)}
+.logo{width:40px;height:auto}
+.brand-name{font-weight:700}
+.primary-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1rem}
+.primary-nav a{color:var(--text);text-decoration:none;padding:.5rem}
+.primary-nav a:focus{outline:var(--focus);border-radius:6px}
+.nav-toggle{display:none;background:none;border:0;padding:.5rem}
+.hamburger{width:20px;height:2px;background:var(--text);display:block;position:relative}
+.hamburger:before,.hamburger:after{content:"";position:absolute;left:0;right:0;height:2px;background:var(--text)}
+.hamburger:before{top:-6px}.hamburger:after{top:6px}
+
+.hero{padding:2.5rem 0}
+.hero-grid{display:grid;grid-template-columns:1fr 420px;gap:2rem;align-items:center}
+.hero h1{font-size:2rem;margin:.25rem 0}
+.lede{color:var(--muted);font-size:1.05rem}
+.hero-media img{width:100%;height:auto;border-radius:var(--radius)}
+.hero-ctas{display:flex;gap:.75rem;margin-top:1rem}
+.btn{display:inline-block;padding:.6rem 1rem;border-radius:8px;text-decoration:none;border:1px solid transparent;background:transparent;color:var(--primary)}
+.btn.primary{background:var(--accent);color:#fff;border-color:var(--accent-2)}
+.btn.ghost{background:transparent;border:1px solid #dfeef0}
+
+.features{padding:2rem 0}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.feature{background:var(--surface);padding:1rem;border-radius:12px;box-shadow:0 1px 2px rgba(10,10,10,0.03)}
+.feature img{width:48px;height:48px}
+
+.pricing{padding:2rem 0}
+.pricing-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.plan{background:var(--surface);padding:1rem;border-radius:12px;border:1px solid #ecf4f6}
+.plan.featured{border:2px solid var(--accent-2);transform:translateY(-6px)}
+.price{font-size:1.25rem;font-weight:700}
+
+.testimonials{padding:2rem 0}
+.test-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.testimonial{background:#fff;padding:1rem;border-radius:12px;border:1px solid #eef6f7}
+.testimonial cite{display:block;margin-top:.5rem;color:var(--muted)}
+
+.site-footer{background:#fff;border-top:1px solid #eaf2f4;padding:1.5rem 0;margin-top:2rem}
+.footer-grid{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.footer-nav ul{display:flex;gap:1rem;list-style:none;padding:0;margin:0}
+.muted{color:var(--muted)}
+
+.container .team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem}
+.team-member img{width:100%;height:auto;border-radius:8px}
+
+/* Contact form */
+.form-row{margin-bottom:.75rem;display:flex;flex-direction:column}
+label{font-weight:600;margin-bottom:.35rem}
+input,textarea{padding:.6rem;border-radius:8px;border:1px solid #d8e6ea}
+input:focus,textarea:focus{outline:var(--focus)}
+.error{color:#b00020;font-size:.9rem;height:1.1rem}
+.form-success{color:green;margin-top:.5rem}
+
+/* Responsive */
+@media (max-width:880px){
+  .hero-grid{grid-template-columns:1fr}
+  .nav-toggle{display:block}
+  .primary-nav{display:none}
+  .primary-nav.open{display:block;background:#fff;position:absolute;left:0;right:0;top:64px;padding:1rem;border-top:1px solid #e6eef3}
+  .primary-nav ul{flex-direction:column}
+  .footer-grid{flex-direction:column;align-items:flex-start}
+}
+
+/* Focus indicators for keyboard users */
+a:focus,.btn:focus,button:focus{outline:var(--focus);outline-offset:2px}

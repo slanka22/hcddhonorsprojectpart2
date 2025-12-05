@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="tfTitle tfDesc">
+  <title id="tfTitle">Founder portrait placeholder</title>
+  <desc id="tfDesc">Stylized portrait placeholder for Lena Rivers</desc>
+  <rect width="100%" height="100%" fill="#f6fffb"/>
+  <circle cx="80" cy="56" r="30" fill="#00BFA6"/>
+  <rect x="40" y="100" width="80" height="30" rx="8" fill="#e8f9f2"/>
+</svg>
